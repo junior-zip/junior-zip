@@ -3,22 +3,35 @@
 
 ```typescript
 const aboutMe = {
-  work: "Backend Engineer | Data Engineer",
-  study: "Information Systems at IF Sergipe - Lagarto Campus",
-  learning: ["Data Engineering", "Back-end Development", "AI", "AWS solutions", "Microsservices"],
-  curiousAbout: ["LLM", "Deep Learning", "Angular"],
-  funFact: "I've already made a DELETE without a WHERE... it happens :O",
-  hobbies: ["Comic books", "Star Wars", "Run in my free time"]
+  role: "Backend Data Developer",
+  work: "Backend Engineer @ MMS Soluções e Consultoria (multitenant health regulation platform)",
+  education: "B.Sc. Information Systems @ IF Sergipe - Lagarto Campus 🎓",
+  maintaining: "Beiju: open-source TypeScript analytical query builder (npm: beiju)",
+  certifications: ["AWS Certified AI Practitioner", "AWS Certified Cloud Practitioner"],
+  nextCert: "AWS Certified Solutions Architect – Associate",
+  learning: ["Data Engineering", "AWS Architecture", "AI Agents & MCP", "Microservices"],
+  curiousAbout: ["LLMs", "RAG", "Data Mesh", "Deep Learning", "Angular"],
+  funFact: "I've already run a DELETE without a WHERE... it happens :O",
+  hobbies: ["Comic books", "Star Wars", "D&D", "Running 🏃"],
 };
 ```
 ```typescript
-  backendDevelopment = {
-    languagesAndFrameworks: ["Node.js", "TypeScript", "NestJS", "Java", "Spring Boot"],
-    ORM/QB: ["Prisma", "TypeORM", "JPA","Beiju"],
-    databases: ["MySQL", "PostgreSQL", "MongoDB", "RDS"],
-    testing: ["JUnit", "Mockito", "Vitest"],
-    technologies: ["Docker", "Kubernetes", "Grafana", "RabbitMQ"],
-    cloudComputing: ['AWS', 'AZURE']
+  const backendDevelopment = {
+  languages: ["Java 21", "TypeScript", "Python", "SQL"],
+  frameworks: ["Spring Boot", "Spring Security", "NestJS", "Node.js"],
+  ormAndQueryBuilders: ["JPA/Hibernate", "TypeORM", "Prisma", "Beiju"],
+  databases: ["PostgreSQL", "MySQL", "MongoDB", "Amazon RDS"],
+  messaging: ["RabbitMQ"],
+  testing: ["JUnit 5", "Mockito", "Testcontainers", "Vitest"],
+  devops: ["Docker", "Kubernetes", "GitHub Actions", "Maven"],
+  observability: ["Grafana"],
+  cloud: ["AWS", "Azure"],
+  architecture: ["Clean Architecture", "Hexagonal", "DDD", "TDD"],
+};
+
+const dataEngineering = {
+  tools: ["Python", "Databricks", "PostgreSQL", "MongoDB"],
+  focus: ["ETL pipelines", "Data Warehousing", "OLAP & Window Functions"],
 };
 
 
