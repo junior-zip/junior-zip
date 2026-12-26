@@ -16,24 +16,17 @@ const aboutMe = {
 };
 ```
 ```typescript
-  const backendDevelopment = {
-  languages: ["Java 21", "TypeScript", "Python", "SQL"],
+  const skills = {
+  languages: ["Java 21", "TypeScript", "SQL"],
   frameworks: ["Spring Boot", "Spring Security", "NestJS", "Node.js"],
-  ormAndQueryBuilders: ["JPA/Hibernate", "TypeORM", "Prisma", "Beiju"],
-  databases: ["PostgreSQL", "MySQL", "MongoDB", "Amazon RDS"],
+  databases: ["PostgreSQL", "MySQL", "MongoDB", "Amazon RDS","JPA/Hibernate", "TypeORM", "Prisma", "Beiju"],
   messaging: ["RabbitMQ"],
-  testing: ["JUnit 5", "Mockito", "Testcontainers", "Vitest"],
-  devops: ["Docker", "Kubernetes", "GitHub Actions", "Maven"],
-  observability: ["Grafana"],
+  testing: ["JUnit 5", "Mockito", "Vitest"],
+  devops: ["Docker", "Kubernetes", "GitHub Actions", "Maven", "Grafana"],
   cloud: ["AWS", "Azure"],
   architecture: ["Clean Architecture", "Hexagonal", "DDD", "TDD"],
+  dataEngineering: ["Python", "Databricks","ETL pipelines", "Data Warehousing", "OLAP & Window Functions", "Sagemaker"]
 };
-
-const dataEngineering = {
-  tools: ["Python", "Databricks", "PostgreSQL", "MongoDB"],
-  focus: ["ETL pipelines", "Data Warehousing", "OLAP & Window Functions"],
-};
-
 
 ```
 
